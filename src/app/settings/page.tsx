@@ -420,7 +420,7 @@ export default function SettingsPage() {
         <Card className="p-5">
           <Eyebrow>Use Career Lens from other apps</Eyebrow>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            Career Lens is also an MCP server. Add this to an MCP client such as Claude Desktop to search, read pages, query your research and run analyses from there.
+            Career Lens is also an MCP server. Add this to any MCP client to search, read pages, query your research and run analyses from there.
           </p>
           <div className="relative mt-4">
             <pre className="scroll-thin overflow-x-auto rounded-xl bg-surface-2 p-4 font-mono text-[12px] leading-relaxed">{mcpSnippet}</pre>

@@ -17,7 +17,7 @@ export type ToolDefinition = {
 /**
  * Career Lens capabilities as tools. The app's agents use the same underlying
  * functions, and the MCP server in mcp/server.ts exposes this list to any MCP
- * client such as Claude Desktop.
+ * client.
  */
 export const TOOLS: ToolDefinition[] = [
   {

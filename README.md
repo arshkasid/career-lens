@@ -90,7 +90,7 @@ Research is stored per company, so a second posting from the same company reuses
 
 Career Lens works with the Model Context Protocol in both directions.
 
-**As a server.** Other MCP clients can use Career Lens tools: `google_search`, `fetch_page`, `search_research`, `get_resume`, `list_analyses`, `get_report` and `analyze_job`. Settings shows a ready-to-copy configuration for clients such as Claude Desktop. To run it by hand:
+**As a server.** Other MCP clients can use Career Lens tools: `google_search`, `fetch_page`, `search_research`, `get_resume`, `list_analyses`, `get_report` and `analyze_job`. Settings shows a ready-to-copy configuration. To run it by hand:
 
 ```bash
 npm run mcp
